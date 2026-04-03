@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Laundry Coordination</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <header class="banner">
+    <h1>🧺 Smart Laundry Coordination 🧺</h1>
+    <p>Efficient laundry system for hostel students</p>
+  </header>
+
+  <main>
+    <!-- Schedule -->
+    <section id="schedule">
+      <h2>Drop-off Schedule</h2>
+      <ul>
+        <li>Monday: 8 AM – 10 AM</li>
+        <li>Wednesday: 8 AM – 10 AM</li>
+        <li>Friday: 8 AM – 10 AM</li>
+      </ul>
+    </section>
+
+    <!-- Tracking -->
+    <section id="tracking">
+      <h2>Track Your Laundry</h2>
+      <input type="text" id="studentName" placeholder="Enter your name">
+      <input type="text" id="laundryId" placeholder="Enter laundry ID">
+      <button onclick="trackLaundry()">Track</button>
+      <div id="trackResult"></div>
+    </section>
+
+    <!-- Admin Panel -->
+    <section id="admin">
+      <h2>Admin Panel</h2>
+      <input type="text" id="adminName" placeholder="Student name">
+      <input type="text" id="adminId" placeholder="Laundry ID">
+      <select id="statusSelect">
+        <option value="Submitted">Submitted</option>
+        <option value="Washing">Washing</option>
+        <option value="Ready">Ready for Pickup</option>
+      </select>
+      <button onclick="updateStatus()">Update Status</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Hostel Laundry Hub</p>
+  </footer>
+</body>
+</html>
